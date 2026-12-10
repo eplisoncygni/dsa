@@ -1,0 +1,23 @@
+{
+  "probs": {
+    "344": {
+      "p1": 1,
+      "p2": 0,
+      "p3": 0,
+      "lastAt": 1796885823112,
+      "nextDue": 1797145023112,
+      "best": 0,
+      "fails": [],
+      "note": "helper function"
+    }
+  },
+  "gates": {},
+  "activity": {
+    "2026-12-09": 1
+  },
+  "quizStats": {
+    "right": 0,
+    "total": 0
+  },
+  "updatedAt": 1796885887730
+}

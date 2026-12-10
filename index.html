@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DSA Mastery — Learn &amp; Interview Speed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="side" aria-label="Sections">
+    <div class="side-top">
+      <div>
+        <h2>DSA Mastery</h2>
+        <p class="sub">learn deeply · pass senior rounds</p>
+      </div>
+      <button class="icon-btn" id="themeToggle" title="Toggle light/dark theme" aria-label="Toggle theme">◐</button>
+    </div>
+
+    <div class="lang-switch" role="group" aria-label="Code language">
+      <button data-lang="both" aria-pressed="true" title="Python 3 and C# side by side">Py + C#</button>
+      <button data-lang="py" aria-pressed="false">Python</button>
+      <button data-lang="cs" aria-pressed="false">C#</button>
+    </div>
+
+    <div class="navgrp">
+      <p>Workspace</p>
+      <button data-goto="today">Today &amp; Plan <span class="badge" id="dueBadgeSide" hidden>0</span></button>
+      <button data-goto="models">Mental Models</button>
+      <button data-goto="quiz">90s Recognition</button>
+      <button data-goto="drill">Timed Drill</button>
+      <button data-goto="cheat">Cheatsheet &amp; Py/C#</button>
+      <button data-goto="progress">Progress &amp; Sync</button>
+    </div>
+
+    <div id="sideFamilies"></div>
+  </nav>
+
+  <main class="main">
+    <div class="mobile-bar">
+      <span class="mobile-brand">DSA Mastery</span>
+      <div class="mobile-actions">
+        <div class="lang-switch compact" role="group" aria-label="Code language">
+          <button data-lang="both" aria-pressed="true">Both</button>
+          <button data-lang="py" aria-pressed="false">Py</button>
+          <button data-lang="cs" aria-pressed="false">C#</button>
+        </div>
+        <button class="icon-btn" id="themeToggleMob" title="Toggle light/dark theme" aria-label="Toggle theme">◐</button>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div id="v-today" class="view on"></div>
+      <div id="v-topic" class="view"></div>
+      <div id="v-models" class="view"></div>
+      <div id="v-quiz" class="view"></div>
+      <div id="v-drill" class="view"></div>
+      <div id="v-cheat" class="view"></div>
+      <div id="v-progress" class="view"></div>
+    </div>
+  </main>
+</div>
+
+<div class="dock" id="dock" aria-live="off">
+  <div class="dk" id="dockClock">00:00</div>
+  <div class="dl" id="dockLabel"></div>
+  <div class="btnrow">
+    <button class="btn sm primary" id="dockOpen">Open drill</button>
+    <button class="btn sm ghost" id="dockCancel">Discard</button>
+  </div>
+</div>
+
+<nav class="tabs" aria-label="Main">
+  <button data-goto="today" aria-current="page"><span class="ic">▤</span>Plan<span class="tab-dot" id="dueDotMob" hidden></span></button>
+  <button data-goto="models"><span class="ic">◈</span>Models</button>
+  <button data-goto="quiz"><span class="ic">⚡</span>90s</button>
+  <button data-goto="drill"><span class="ic">◷</span>Drill</button>
+  <button data-goto="cheat"><span class="ic">⇄</span>Cheat</button>
+  <button data-goto="progress"><span class="ic">▰</span>Stats</button>
+</nav>
+
+<script src="data-models.js"></script>
+<script src="data-topics-a.js"></script>
+<script src="data-topics-b.js"></script>
+<script src="data-quizzes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
